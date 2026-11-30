@@ -6,7 +6,7 @@
 
 ## How did you check it?
 
-- [ ] `python -m compileall -q DoomScroller600.py`
+- [ ] `python -m compileall -q DoomScroller.py`
 - [ ] Updated docs/changelog (if behavior or privacy changed)
 
 Checks not run and why:
@@ -17,3 +17,5 @@ Checks not run and why:
 - [ ] This change does not add camera, face, or hand data storage or transmission.
 - [ ] If it does, I described the change in `PRIVACY.md` and explained why it is needed.
 - [ ] I did not attach identifiable camera footage or face images.
+
+
