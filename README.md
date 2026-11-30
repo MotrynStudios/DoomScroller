@@ -34,6 +34,7 @@ See [Privacy](PRIVACY.md), [Terms of Use](TERMS_OF_USE.md), [Third-Party Notices
 
 ## Contact
 
-For hiring inquiries, questions, suggestions, collaboration, or other messages, [DM me on Discord](https://discord.com/users/543177724450308136). DMs are open. Please do not send passwords or private camera recordings.
+For issues and bug reports, the main ways to reach us are [GitHub Issues](https://github.com/MotrynStudios/DoomScroller/issues) or [support@motrynstudios.com](mailto:support@motrynstudios.com).
 
+For general inquiries, hiring, suggestions, or collaboration, email [contact@motrynstudios.com](mailto:contact@motrynstudios.com) or [DM me on Discord](https://discord.com/users/543177724450308136). DMs are open. Please do not send passwords or private camera recordings.
 
