@@ -1,17 +1,14 @@
-# DoomScroller600
+# DoomScroller
 
-**Version 0.5P — in development**
+**Version 0.5P — beta, in development**
 
-A local webcam prototype that scrolls the active window when the user raises their eyebrows. This clean-start release uses the supplied `Scroller1200.py` program as its baseline and keeps the project filename `DoomScroller600.py`.
+DoomScroller is a local webcam app that lets you scroll with eyebrow gestures. Raising both eyebrows scrolls forward; raising one eyebrow scrolls backward. The gesture timing and expression checks are designed to distinguish deliberate scrolling from brief facial movements and ordinary expressions.
 
-## Gestures and current limitations
+In the developer's testing, the gesture recognition has reached over 90% accuracy. Results can vary with camera placement, lighting, and individual movement, so DoomScroller is not guaranteed to work equally well for everyone. The project is in beta, and suggestions or specific design changes that could make it work better for different people are welcome.
 
-- Raising both eyebrows scrolls forward; raising one eyebrow scrolls backward.
-- A raised-brow gesture must last at least 0.08 seconds. Gestures held longer than 0.75 seconds are discarded.
-- This source has **no hand gesture detection**.
-- Automatic recalibration is **off by default**. Press the apostrophe key to toggle it on or off. Press `C` to restart calibration manually.
-- The app can label the head as facing away based on its head-orientation estimate. It does not use “a part of the face is not visible” as the only away condition.
-- Expression guards and landmark estimates are experimental. They can suppress intended gestures or miss expressions; they do not identify emotions reliably.
+## Demo
+
+Try the demo at [motrynstudios.com/DoomScroller](https://motrynstudios.com/DoomScroller). Visit [motrynstudios.com](https://motrynstudios.com) for the website.
 
 ## Setup
 
@@ -22,19 +19,21 @@ py -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-python DoomScroller600.py
+python DoomScroller.py
 ```
 
-The script opens the default camera and a resizable preview window. Keep the intended browser or app active because scrolling is sent to the currently focused window. Press `Q` to quit. Press `C` to recalibrate; press the apostrophe key to toggle automatic recalibration; press backslash to set a manual threshold; press comma to hide or show overlay details.
+The app opens the default camera and a resizable preview window. Keep the intended browser or app active because scroll actions go to the currently focused window. Press `Q` to quit. Press `C` to recalibrate; press the apostrophe key to toggle automatic recalibration; press backslash to set a manual threshold; press comma to hide or show overlay details.
 
 ## Privacy and safety
 
-Camera frames are processed locally by OpenCV and MediaPipe Face Mesh. This script does not include a camera upload or recording feature. PyAutoGUI sends scroll actions to the active window. Its failsafe is disabled in this supplied source, so use it carefully and close the program with `Q` when finished.
+Camera frames are processed locally by OpenCV and MediaPipe Face Mesh. The app does not include a camera upload or recording feature. PyAutoGUI sends scroll actions to the active window; moving the mouse to a screen corner will not stop the app because PyAutoGUI's corner fail-safe is disabled. Press `Q` to stop the app when you are finished.
 
-This is an experimental assistive prototype, not a medical device or a guarantee of accessibility. Begin in a safe window and confirm that the controls behave as expected before using it with important content.
+DoomScroller is a beta project and is not guaranteed to be suitable for everyone. It is not a medical device. Please try it in a safe window first and share suggestions or accessibility-related changes that could help it work better for your needs.
 
 See [Privacy](PRIVACY.md), [Terms of Use](TERMS_OF_USE.md), [Third-Party Notices](THIRD_PARTY_NOTICES.md), and [Security](SECURITY.md). Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). The project is available under the [MIT License](LICENSE). Retain the copyright and license notice when redistributing.
 
 ## Contact
 
 For hiring inquiries, questions, suggestions, collaboration, or other messages, [DM me on Discord](https://discord.com/users/543177724450308136). DMs are open. Please do not send passwords or private camera recordings.
+
+
