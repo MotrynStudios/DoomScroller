@@ -32,6 +32,19 @@ DoomScroller is a beta project and is not guaranteed to be suitable for everyone
 
 See [Privacy](PRIVACY.md), [Terms of Use](TERMS_OF_USE.md), [Third-Party Notices](THIRD_PARTY_NOTICES.md), and [Security](SECURITY.md). Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). The project is available under the [MIT License](LICENSE). Retain the copyright and license notice when redistributing.
 
+## Roadmap
+
+Planned areas of development include:
+
+- Improved facial and emotional tracking.
+- A DoomScroller desktop application with visual controls and usage statistics.
+- Hand gesture support.
+- Mouth gesture support.
+- Speech support.
+- More improvements based on community feedback.
+
+The roadmap is subject to change as the project develops.
+
 ## Contact
 
 For issues and bug reports, the main ways to reach us are [GitHub Issues](https://github.com/MotrynStudios/DoomScroller/issues) or [support@motrynstudios.com](mailto:support@motrynstudios.com).
